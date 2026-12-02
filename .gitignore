@@ -1,0 +1,8 @@
+# Configuración local de herramientas de agente: no forma parte del sitio
+.agents/
+skills-lock.json
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
